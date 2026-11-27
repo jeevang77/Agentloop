@@ -76,7 +76,7 @@ def chat_agent():
 
         print("\nSending message to Gemini...")
         interaction = client.interactions.create(
-            model="gemini-2.5-flash",
+            model="gemini-3.5-flash",
             input=user_input,
             tools=[weather_function],
             previous_interaction_id=previous_interaction_id,
@@ -121,7 +121,7 @@ def chat_agent():
 
             # Send the function result back to Gemini
             interaction = client.interactions.create(
-                model="gemini-2.5-flash",
+                model="gemini-3.5-flash",
                 input=function_results,
                 tools=[weather_function],
                 previous_interaction_id=interaction.id,
